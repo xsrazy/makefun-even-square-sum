@@ -7,7 +7,7 @@ def main() -> None:
     data = None
     out_path = None
     try:
-        names = [n for n in os.listdir("/input") if n.endswith(".in")]
+        names = sorted(n for n in os.listdir("/input") if n.endswith(".in"))
     except OSError:
         names = []
     if len(names) == 1:
